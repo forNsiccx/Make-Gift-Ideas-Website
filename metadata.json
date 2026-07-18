@@ -1,0 +1,6 @@
+{
+  "name": "MakeGiftIdeas",
+  "description": "Free Gift Ideas Generator tool providing personalized and non-personalized gift suggestions for any person, occasion, or budget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
