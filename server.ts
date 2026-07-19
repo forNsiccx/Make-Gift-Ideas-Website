@@ -32,10 +32,10 @@ async function startServer() {
          contents = `Generate 12 gift ideas. 
 Relationship: ${relationship}
 Age: ${age || 'Not specified'}
-Budget: ${budget ? `Up to $${budget}` : 'Not specified'}
+Budget: STRICTLY UNDER $${budget || 500}. Do NOT suggest any items that cost more than $${budget || 500}.
 Interests: ${interests || 'Not specified'}
 Occasion: ${occasion || 'Not specified'}
-Focus on thoughtful, specific items rather than generic categories. Include some unique or clever ideas.`;
+Focus on thoughtful, specific items rather than generic categories. Include some unique or clever ideas. It is CRITICAL that every single item is realistic and costs less than the budget of $${budget || 500}.`;
       }
 
       const response = await ai.models.generateContent({

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import React, { useState } from 'react';
 import { GeneratorParams } from '../types';
 import { Sparkles, Loader2 } from 'lucide-react';
 
